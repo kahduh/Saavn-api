@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/search/songs", "destination": "/api/search/songs" },
+    { "source": "/result", "destination": "/api/search/songs" }
+  ]
+}
